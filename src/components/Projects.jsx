@@ -195,7 +195,7 @@ export default function Projects() {
         {/* View More on GitHub Call-to-Action */}
         <div className="mt-14 text-center">
           <a
-            href="https://github.com/yigermaladinew97-a11y"
+            href="https://github.com/Yige-A"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex max-w-full items-center justify-center gap-2.5 rounded-full border border-white/10 bg-[#101426] px-5 py-3 text-xs font-mono text-[#d3d8e8] transition-all duration-300 hover:border-[#16f2b3]/50 hover:text-[#16f2b3] hover:shadow-[0_0_25px_rgba(22,242,179,0.15)] hover:-translate-y-1 sm:px-8 sm:py-3.5 sm:text-sm"

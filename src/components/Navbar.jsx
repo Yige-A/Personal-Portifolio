@@ -1,5 +1,4 @@
 import { useState, useEffect } from "react";
-import logoImg from "../assets/logo.jpg";
 
 // Navigation routes configuration
 const navLinks = [
@@ -68,20 +67,13 @@ export default function Navbar() {
           <a
             href="#home"
             className="group relative z-50 flex items-center gap-2.5 transition-transform duration-300 hover:scale-105"
-            aria-label="YIGE Home"
+            aria-label="Dev Home"
             onClick={() => setMenuOpen(false)}
           >
-            <div className="relative size-10 md:size-11 overflow-hidden rounded-full ring-2 ring-[#16f2b3]/60 shadow-[0_0_15px_rgba(22,242,179,0.35)] transition-all duration-300 group-hover:ring-[#16f2b3] group-hover:shadow-[0_0_25px_rgba(22,242,179,0.6)]">
-              <img
-                src={logoImg}
-                alt="YIGE Logo"
-                className="h-full w-full object-cover"
-              />
-            </div>
             <span className="font-display text-base md:text-lg font-semibold tracking-wider text-white transition-colors duration-300">
               <span className="text-[#16f2b3] font-mono text-sm md:text-base opacity-85">&lt;&#123;</span>
               <span className="mx-0.5 text-white group-hover:text-[#16f2b3] transition-colors duration-300">
-                YIGE
+                Dev
               </span>
               <span className="text-[#16f2b3] font-mono text-sm md:text-base opacity-85">/&#125;&gt;</span>
             </span>

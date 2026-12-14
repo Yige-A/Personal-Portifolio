@@ -19,19 +19,6 @@ export const skillsData = [
     ),
   },
   {
-    name: "TypeScript",
-    category: "frontend",
-    icon: (
-      <svg className="size-8" viewBox="0 0 24 24" fill="none">
-        <rect width="24" height="24" rx="4" fill="#3178C6" />
-        <path
-          d="M4.5 10.5h6v1.8H8.5v6.2H6.5v-6.2H4.5v-1.8zm8 7.3c.9.5 1.9.8 3 .8 1.1 0 1.9-.5 1.9-1.3 0-.8-.7-1.2-1.9-1.7l-.7-.3c-1.8-.7-2.9-1.6-2.9-3.2 0-1.8 1.4-3.1 3.5-3.1 1.3 0 2.4.4 3.2 1l-1 1.6c-.7-.5-1.5-.8-2.3-.8-1 0-1.6.5-1.6 1.2 0 .7.6 1.1 1.6 1.5l.7.3c2 .8 3.2 1.7 3.2 3.5 0 2-1.6 3.3-3.8 3.3-1.5 0-2.9-.5-3.8-1.3l1-1.6z"
-          fill="#FFFFFF"
-        />
-      </svg>
-    ),
-  },
-  {
     name: "React",
     category: "frontend",
     icon: (
@@ -40,25 +27,6 @@ export const skillsData = [
         <ellipse cx="12" cy="12" rx="10" ry="4.2" fill="none" stroke="currentColor" strokeWidth="1.5" transform="rotate(90 12 12)" />
         <ellipse cx="12" cy="12" rx="10" ry="4.2" fill="none" stroke="currentColor" strokeWidth="1.5" transform="rotate(150 12 12)" />
         <circle cx="12" cy="12" r="1.8" fill="currentColor" />
-      </svg>
-    ),
-  },
-  {
-    name: "Next.js",
-    category: "frontend",
-    icon: (
-      <svg className="size-8" viewBox="0 0 24 24" fill="none">
-        <circle cx="12" cy="12" r="11" fill="#000000" stroke="#333333" strokeWidth="1.5" />
-        <path d="M7.5 7.5v9h2.2v-5.6l6.8 7.3c.4-.3.8-.7 1.1-1.1l-7-7.6h-3.1zM14.3 7.5h2.2v6.2l-2.2-2.4v-3.8z" fill="#FFFFFF" />
-      </svg>
-    ),
-  },
-  {
-    name: "Tailwind CSS",
-    category: "frontend",
-    icon: (
-      <svg className="size-8 text-[#38BDF8]" viewBox="0 0 24 24" fill="currentColor">
-        <path d="M12.001 4.8c-3.2 0-5.2 1.6-6 4.8 1.2-1.6 2.6-2.2 4.2-1.8.913.228 1.565.89 2.288 1.624C13.666 10.618 15.027 12 18.001 12c3.2 0 5.2-1.6 6-4.8-1.2 1.6-2.6 2.2-4.2 1.8-.913-.228-1.565-.89-2.288-1.624C16.336 6.182 14.975 4.8 12.001 4.8zm-6 7.2c-3.2 0-5.2 1.6-6 4.8 1.2-1.6 2.6-2.2 4.2-1.8.913.228 1.565.89 2.288 1.624 1.177 1.194 2.538 2.576 5.512 2.576 3.2 0 5.2-1.6 6-4.8-1.2 1.6-2.6 2.2-4.2 1.8-.913-.228-1.565-.89-2.288-1.624C10.336 13.382 8.975 12 6.001 12z" />
       </svg>
     ),
   },

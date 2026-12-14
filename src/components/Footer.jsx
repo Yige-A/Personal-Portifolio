@@ -1,5 +1,3 @@
-import logoImg from "../assets/logo.jpg";
-
 export default function Footer() {
   const currentYear = new Date().getFullYear();
 
@@ -24,40 +22,19 @@ export default function Footer() {
           <a
             href="#home"
             className="group flex items-center gap-2.5 font-display text-base font-semibold tracking-wider transition-transform duration-300 hover:scale-105"
-            aria-label="YIGE Home"
+            aria-label="Dev Home"
           >
-            <div className="relative size-8 overflow-hidden rounded-full ring-2 ring-[#16f2b3]/50 shadow-[0_0_10px_rgba(22,242,179,0.25)] transition-all duration-300 group-hover:ring-[#16f2b3]">
-              <img
-                src={logoImg}
-                alt="YIGE Logo"
-                className="h-full w-full object-cover"
-              />
-            </div>
             <span>
               <span className="text-[#16f2b3] font-mono text-sm opacity-85">&lt;&#123;</span>
               <span className="mx-0.5 text-white group-hover:text-[#16f2b3] transition-colors duration-300">
-                YIGE
+                Dev
               </span>
               <span className="text-[#16f2b3] font-mono text-sm opacity-85">/&#125;&gt;</span>
             </span>
           </a>
           <p className="font-mono text-xs text-[#8892b0] text-center sm:text-left">
-            © {currentYear} Developer Portfolio. Designed & Built with ❤️ and code.
+            © {currentYear} Developer Portfolio. Designed & Built with code.
           </p>
-        </div>
-
-        {/* Tech stack badge */}
-        <div className="flex flex-wrap items-center justify-center gap-2 font-mono text-xs text-[#8892b0]">
-          <span>Built with</span>
-          <span className="rounded bg-white/5 px-2 py-0.5 text-[#16f2b3]">
-            React
-          </span>
-          <span className="rounded bg-white/5 px-2 py-0.5 text-[#38bdf8]">
-            Tailwind CSS
-          </span>
-          <span className="rounded bg-white/5 px-2 py-0.5 text-[#b249f8]">
-            Vite
-          </span>
         </div>
 
         {/* Back to top button */}
